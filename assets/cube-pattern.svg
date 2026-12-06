@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <g fill="none" stroke="rgba(165, 195, 225, 0.045)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Top-left cube (centered at 35, 35) -->
+    <polygon points="35,13 54,24 54,46 35,57 16,46 16,24" />
+    <polyline points="16,24 35,35 54,24" />
+    <line x1="35" y1="35" x2="35" y2="57" />
+
+    <!-- Bottom-right offset cube (centered at 105, 105) -->
+    <polygon points="105,83 124,94 124,116 105,127 86,116 86,94" />
+    <polyline points="86,94 105,105 124,94" />
+    <line x1="105" y1="105" x2="105" y2="127" />
+  </g>
+</svg>

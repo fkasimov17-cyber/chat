@@ -1,0 +1,14 @@
+{
+  "name": "suhbat-messenger",
+  "version": "1.0.0",
+  "description": "Suhbat — Real-time WebSocket-powered desktop web messenger",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
